@@ -1,0 +1,12 @@
+{
+ "version": "2.0.1",
+ "notes": "Mises à jour en ligne : ZStudio trouve et installe les nouvelles versions tout seul, après ton accord.",
+ "taille": 167603431,
+ "sha512": "xx9l+zjrOyH9eDVV61iO0YRLtQ0pyVSMct45080ALoCISCuvtojXrh+D/ZXE5l+qpl58TsC4otfmn743wvrXtw==",
+ "morceaux": [
+  "../v2.0.1/Installer-ZStudio-2.0.1.exe.01",
+  "../v2.0.1/Installer-ZStudio-2.0.1.exe.02",
+  "../v2.0.1/Installer-ZStudio-2.0.1.exe.03",
+  "../v2.0.1/Installer-ZStudio-2.0.1.exe.04"
+ ]
+}
