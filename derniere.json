@@ -1,12 +1,12 @@
 {
- "version": "2.0.1",
- "notes": "Mises à jour en ligne : ZStudio trouve et installe les nouvelles versions tout seul, après ton accord.",
- "taille": 167603431,
- "sha512": "xx9l+zjrOyH9eDVV61iO0YRLtQ0pyVSMct45080ALoCISCuvtojXrh+D/ZXE5l+qpl58TsC4otfmn743wvrXtw==",
+ "version": "2.2.0",
+ "notes": "Mes projets, suivi de tes comptes YouTube, TikTok et Instagram, et clips automatiques à la durée de ton choix. ZStudio ne ralentit plus quand la lecture est arrêtée à la fin du montage.",
+ "taille": 167622008,
+ "sha512": "OyPF0jDwrnfeMpGsx5h1eukB4sxkS7BTgl53U+5IZuc1+S/4kDL1uGngvo/HkPC7ByXMoQx3jnV9837hph8pzA==",
  "morceaux": [
-  "../v2.0.1/Installer-ZStudio-2.0.1.exe.01",
-  "../v2.0.1/Installer-ZStudio-2.0.1.exe.02",
-  "../v2.0.1/Installer-ZStudio-2.0.1.exe.03",
-  "../v2.0.1/Installer-ZStudio-2.0.1.exe.04"
+  "../v2.2.0/Installer-ZStudio-2.2.0.exe.01",
+  "../v2.2.0/Installer-ZStudio-2.2.0.exe.02",
+  "../v2.2.0/Installer-ZStudio-2.2.0.exe.03",
+  "../v2.2.0/Installer-ZStudio-2.2.0.exe.04"
  ]
 }
