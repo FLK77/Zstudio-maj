@@ -1,12 +1,12 @@
 {
- "version": "3.0.1",
- "notes": "Mise à jour réparée : une fenêtre montre l'installation, puis ZStudio se rouvre tout seul. Fermer ZStudio l'arrête vraiment, et tes dernières modifications sont toujours gardées.",
- "taille": 167447150,
- "sha512": "iA5vcXxt7f+EQMoc2k7PVwCr7p9+MRMIOlcqXSWq3DF5QoT+W1bRMHV42Y8ikG2uZyH+tCMa/OBrvKopqVkY8g==",
+ "version": "3.1.0",
+ "notes": "35 overlays animés à poser sur tes vidéos, sous-titres mot par mot et interface animée.",
+ "taille": 167464794,
+ "sha512": "EJZwDUHSymDuLBxhCBtHNyOKnx34ZMMCXAQzRYuSw5WD9AAXmDddJYaXW2V+wEL4Q6vHxVhc6PoB4fDGgAWziA==",
  "morceaux": [
-  "../v3.0.1/Installer-ZStudio-3.0.1.exe.01",
-  "../v3.0.1/Installer-ZStudio-3.0.1.exe.02",
-  "../v3.0.1/Installer-ZStudio-3.0.1.exe.03",
-  "../v3.0.1/Installer-ZStudio-3.0.1.exe.04"
+  "../v3.1.0/Installer-ZStudio-3.1.0.exe.01",
+  "../v3.1.0/Installer-ZStudio-3.1.0.exe.02",
+  "../v3.1.0/Installer-ZStudio-3.1.0.exe.03",
+  "../v3.1.0/Installer-ZStudio-3.1.0.exe.04"
  ]
 }
