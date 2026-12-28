@@ -1,12 +1,12 @@
 {
- "version": "2.2.0",
- "notes": "Mes projets, suivi de tes comptes YouTube, TikTok et Instagram, et clips automatiques à la durée de ton choix. ZStudio ne ralentit plus quand la lecture est arrêtée à la fin du montage.",
- "taille": 167622008,
- "sha512": "OyPF0jDwrnfeMpGsx5h1eukB4sxkS7BTgl53U+5IZuc1+S/4kDL1uGngvo/HkPC7ByXMoQx3jnV9837hph8pzA==",
+ "version": "2.2.1",
+ "notes": "La souris répond de nouveau dans la barre du haut, et le plein écran marche avec son bouton et la touche F11.",
+ "taille": 167621877,
+ "sha512": "rTg24yLUCyv8n6dJEMlVOyd5DnY6YNdB668dZTf5m630FXbnfcTp4YdNqPHgkouo3oe0Dul69ZX+FhvGYuXAdA==",
  "morceaux": [
-  "../v2.2.0/Installer-ZStudio-2.2.0.exe.01",
-  "../v2.2.0/Installer-ZStudio-2.2.0.exe.02",
-  "../v2.2.0/Installer-ZStudio-2.2.0.exe.03",
-  "../v2.2.0/Installer-ZStudio-2.2.0.exe.04"
+  "../v2.2.1/Installer-ZStudio-2.2.1.exe.01",
+  "../v2.2.1/Installer-ZStudio-2.2.1.exe.02",
+  "../v2.2.1/Installer-ZStudio-2.2.1.exe.03",
+  "../v2.2.1/Installer-ZStudio-2.2.1.exe.04"
  ]
 }
