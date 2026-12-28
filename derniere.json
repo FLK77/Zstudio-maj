@@ -1,12 +1,12 @@
 {
- "version": "3.0.0",
- "notes": "Nouvel habillage et nouvelle organisation, plus simples et plus lisibles, avec toutes les fonctions gardées.",
- "taille": 167447151,
- "sha512": "nUevu2oUVP8/JZFl6apOaJ/r3cmFJW7Hoboxo+1+qmPscAkiPKLCZFsx0y2ZS8MFkVdL/Gcwqo6qGxCITs4xZw==",
+ "version": "3.0.1",
+ "notes": "Mise à jour réparée : une fenêtre montre l'installation, puis ZStudio se rouvre tout seul. Fermer ZStudio l'arrête vraiment, et tes dernières modifications sont toujours gardées.",
+ "taille": 167447150,
+ "sha512": "iA5vcXxt7f+EQMoc2k7PVwCr7p9+MRMIOlcqXSWq3DF5QoT+W1bRMHV42Y8ikG2uZyH+tCMa/OBrvKopqVkY8g==",
  "morceaux": [
-  "../v3.0.0/Installer-ZStudio-3.0.0.exe.01",
-  "../v3.0.0/Installer-ZStudio-3.0.0.exe.02",
-  "../v3.0.0/Installer-ZStudio-3.0.0.exe.03",
-  "../v3.0.0/Installer-ZStudio-3.0.0.exe.04"
+  "../v3.0.1/Installer-ZStudio-3.0.1.exe.01",
+  "../v3.0.1/Installer-ZStudio-3.0.1.exe.02",
+  "../v3.0.1/Installer-ZStudio-3.0.1.exe.03",
+  "../v3.0.1/Installer-ZStudio-3.0.1.exe.04"
  ]
 }
