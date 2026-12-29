@@ -1,12 +1,12 @@
 {
- "version": "3.1.0",
- "notes": "35 overlays animés à poser sur tes vidéos, sous-titres mot par mot et interface animée.",
- "taille": 167464794,
- "sha512": "EJZwDUHSymDuLBxhCBtHNyOKnx34ZMMCXAQzRYuSw5WD9AAXmDddJYaXW2V+wEL4Q6vHxVhc6PoB4fDGgAWziA==",
+ "version": "3.2.0",
+ "notes": "Nouvelle partie Capture pour filmer tes parties de jeu, et bulles d'aide qui ne recouvrent plus la timeline.",
+ "taille": 176151313,
+ "sha512": "0H5RtgEmmSwIT/IHRfp0u37aRdkJuF5P6pRrjiJY4wqLf5h+SKE3CwPEdlv3Yo/rIhQLtXuc2N8DjCJHXku6Wg==",
  "morceaux": [
-  "../v3.1.0/Installer-ZStudio-3.1.0.exe.01",
-  "../v3.1.0/Installer-ZStudio-3.1.0.exe.02",
-  "../v3.1.0/Installer-ZStudio-3.1.0.exe.03",
-  "../v3.1.0/Installer-ZStudio-3.1.0.exe.04"
+  "../v3.2.0/Installer-ZStudio-3.2.0.exe.01",
+  "../v3.2.0/Installer-ZStudio-3.2.0.exe.02",
+  "../v3.2.0/Installer-ZStudio-3.2.0.exe.03",
+  "../v3.2.0/Installer-ZStudio-3.2.0.exe.04"
  ]
 }
